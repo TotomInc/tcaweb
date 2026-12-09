@@ -8,7 +8,7 @@ export function Progress({ current, total }: { current: number; total: number })
     <div className="w-full">
       <div className="h-2 w-full rounded-full bg-gray-100">
         <div
-          className="h-2 rounded-full bg-gradient-to-r from-blue-400 to-blue-700 transition-all"
+          className="h-2 rounded-full bg-linear-to-r from-blue-400 to-blue-700 transition-all"
           style={{ width: `${percent}%` }}
         />
       </div>

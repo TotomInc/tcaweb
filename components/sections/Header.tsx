@@ -58,7 +58,7 @@ export function Header() {
             <ArrowRightCircleIcon className="size-5 transition-transform duration-300 ease-out group-hover:rotate-90" />
             <SparklesParticles
               background="transparent"
-              className="pointer-events-none absolute inset-0 h-full w-full"
+              className="pointer-events-none absolute inset-0 size-full"
               maxSize={1.25}
               minSize={0.75}
               particleColor="#9dbbfd"

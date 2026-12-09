@@ -14,7 +14,7 @@ export function Footer() {
 
   return (
     <>
-      <footer className="flex flex-col gap-8 bg-gradient-to-br from-blue-900 to-blue-950 py-8 text-blue-50">
+      <footer className="flex flex-col gap-8 bg-linear-to-br from-blue-900 to-blue-950 py-8 text-blue-50">
         <div className="mx-auto grid max-w-7xl grid-cols-1 flex-col gap-8 px-6 lg:grid-cols-5">
           <div className="flex flex-col items-start gap-4 lg:col-span-2">
             <Logo variant="white" />

@@ -42,7 +42,7 @@ export function OrbitingCircles({
       {React.Children.map(children, (child, index) => (
         <div
           className={twMerge(
-            `absolute flex size-[var(--icon-size)] transform-gpu animate-orbit items-center justify-center rounded-full`,
+            `absolute flex size-(--icon-size) transform-gpu animate-orbit items-center justify-center rounded-full`,
             reverse && "[animation-direction:reverse]",
             className,
           )}

@@ -142,7 +142,7 @@ export function WhyUs({ city }: Props) {
                 delay: index * 0.1,
               }}
             >
-              <span className="flex size-14 items-center justify-center rounded-full bg-gradient-to-br from-white to-blue-100 shadow-lg">
+              <span className="flex size-14 items-center justify-center rounded-full bg-linear-to-br from-white to-blue-100 shadow-lg">
                 <Icon className="size-8 text-blue-800 duration-300 ease-out group-hover:scale-125" />
               </span>
 
@@ -155,7 +155,7 @@ export function WhyUs({ city }: Props) {
 
           <SparklesParticles
             background="transparent"
-            className="pointer-events-none absolute inset-0 h-full w-full"
+            className="pointer-events-none absolute inset-0 size-full"
             maxSize={1.25}
             minSize={0.75}
             particleColor="#9dbbfd"

@@ -67,7 +67,7 @@ export function HeroCentered({ badge, title, description, items }: Props) {
             <motion.li
               key={item}
               animate={{ opacity: 1, y: 0 }}
-              className="flex gap-1.5 text-center text-base leading-6 font-medium lg:text-lg"
+              className="flex gap-1.5 text-center text-base/6 font-medium lg:text-lg"
               initial={{ opacity: 0, y: 20 }}
               transition={{ duration: 0.4, delay: 0.7 + index * 0.1 }}
             >

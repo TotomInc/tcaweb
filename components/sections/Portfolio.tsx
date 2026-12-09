@@ -75,7 +75,7 @@ export function Portfolio() {
                   <motion.span
                     key={tag}
                     animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-                    className="block w-fit rounded-full bg-gradient-to-b from-gray-300 to-gray-200 px-3 py-1.5 font-mono text-sm font-semibold tracking-tight inset-shadow-sm inset-shadow-gray-900/20"
+                    className="block w-fit rounded-full bg-linear-to-b from-gray-300 to-gray-200 px-3 py-1.5 font-mono text-sm font-semibold tracking-tight inset-shadow-sm inset-shadow-gray-900/20"
                     initial={{ opacity: 0, y: 20 }}
                     transition={{
                       duration: 0.5,

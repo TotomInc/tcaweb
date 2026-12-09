@@ -63,11 +63,11 @@ export function Item1() {
             ease: "easeOut",
           }}
         >
-          <span className="flex size-5 items-center justify-center rounded-sm bg-gradient-to-br from-blue-700 to-blue-900 text-white">
+          <span className="flex size-5 items-center justify-center rounded-sm bg-linear-to-br from-blue-700 to-blue-900 text-white">
             <CheckIcon className="size-4" />
           </span>
 
-          <p className="bg-gradient-to-b from-blue-600 to-blue-900 bg-clip-text font-heading text-lg font-medium tracking-tight text-transparent">
+          <p className="bg-linear-to-b from-blue-600 to-blue-900 bg-clip-text font-heading text-lg font-medium tracking-tight text-transparent">
             {item}
           </p>
         </motion.div>

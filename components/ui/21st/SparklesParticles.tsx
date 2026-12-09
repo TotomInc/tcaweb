@@ -101,7 +101,7 @@ function SparklesParticlesCanvas({
   return (
     <motion.div animate={controls} className={twMerge("opacity-0", className)}>
       <Particles
-        className={twMerge("h-full w-full")}
+        className={twMerge("size-full")}
         id={id || generatedId}
         particlesLoaded={particlesLoaded}
         options={createSparklesOptions({

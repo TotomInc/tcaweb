@@ -85,7 +85,7 @@ export default async function Page({ params }: Props) {
               <br />
               de votre entreprise
               <br />
-              <AuroraText className="rotate-[-2deg] rounded-lg bg-white px-3 py-2 text-primary shadow-xl">
+              <AuroraText className="-rotate-2 rounded-lg bg-white px-3 py-2 text-primary shadow-xl">
                 près {getPreposition(searchRequest.city.name)}
                 {searchRequest.city.name}
               </AuroraText>
@@ -118,7 +118,7 @@ export default async function Page({ params }: Props) {
               <br />
               de votre activité
               <br />
-              <AuroraText className="rotate-[-2deg] rounded-lg bg-white px-3 py-2 text-primary shadow-xl">
+              <AuroraText className="-rotate-2 rounded-lg bg-white px-3 py-2 text-primary shadow-xl">
                 {getPreposition(searchRequest.industry.name)}
                 {searchRequest.industry.name}
               </AuroraText>
@@ -172,7 +172,7 @@ export default async function Page({ params }: Props) {
               ].map((item) => (
                 <li key={item} className="flex gap-2.5 text-base/relaxed">
                   <CheckBadgeIcon className="size-6 shrink-0 text-blue-600" />
-                  <span className="text-base/relaxed leading-6">{item}</span>
+                  <span className="text-base/6">{item}</span>
                 </li>
               ))}
             </ul>

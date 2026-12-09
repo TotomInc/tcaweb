@@ -51,7 +51,7 @@ function Heading({
       <h2
         data-content={label}
         className={twMerge(
-          "mb-2.5 bg-gradient-to-br from-blue-800 via-blue-900 to-blue-950 bg-clip-text text-center font-heading text-2xl font-semibold tracking-tight text-balance text-transparent sm:text-3xl",
+          "mb-2.5 bg-linear-to-br from-blue-800 via-blue-900 to-blue-950 bg-clip-text text-center font-heading text-2xl font-semibold tracking-tight text-balance text-transparent sm:text-3xl",
           labelClassName,
         )}
       >
